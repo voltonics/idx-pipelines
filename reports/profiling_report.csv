@@ -1,0 +1,30 @@
+column,dtype,missing_values
+No,int64,0
+Kode Saham,object,0
+Nama Perusahaan,object,0
+Remarks,object,0
+Sebelumnya,int64,0
+Open Price,int64,0
+Tanggal Perdagangan Terakhir,object,0
+First Trade,int64,0
+Tertinggi,int64,0
+Terendah,int64,0
+Penutupan,int64,0
+Selisih,int64,0
+Volume,int64,0
+Nilai,int64,0
+Frekuensi,int64,0
+Index Individual,float64,0
+Offer,int64,0
+Offer Volume,int64,0
+Bid,int64,0
+Bid Volume,int64,0
+Listed Shares,int64,0
+Tradeble Shares,int64,0
+Weight For Index,int64,0
+Foreign Sell,int64,0
+Foreign Buy,int64,0
+Non Regular Volume,int64,0
+Non Regular Value,int64,0
+Non Regular Frequency,int64,0
+source_file,object,0
